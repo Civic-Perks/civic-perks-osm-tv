@@ -1,6 +1,6 @@
-# TV — OpenStreetMap places and cities
+# Tuvalu — OpenStreetMap places and cities
 
-The named places and the cities of **TV** (TV), cut so
+The named places and the cities of **Tuvalu** (TV), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
