@@ -1,0 +1,26 @@
+{
+ "schema": "civic-perks.osm-places/cell/1../index/1",
+ "at": "2026-12-10T09:45:10.483Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "counts": {
+  "cities": 0,
+  "placesRead": 0,
+  "places": 287,
+  "cells": 75,
+  "withoutKind": 0,
+  "droppedByCellCap": 0,
+  "unchangedCells": 0,
+  "countries": 1,
+  "placesFromCountries": 287
+ },
+ "countries": [
+  "TV"
+ ],
+ "grid": "0.01 degrees; a file is named south,west,north,east",
+ "largestBytes": 5881,
+ "largestFile": "-8.53,179.19,-8.52,179.20.json",
+ "maxBytes": 1000000,
+ "merged": false
+}
