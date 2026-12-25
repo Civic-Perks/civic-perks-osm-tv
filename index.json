@@ -4,7 +4,7 @@
   "iso": "TV",
   "name": "Tuvalu"
  },
- "at": "2026-12-22T04:05:23Z",
+ "at": "2026-12-25T10:55:34Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -40,5 +40,5 @@
  "repositoryOf": 1,
  "repositoryIndex": 1,
  "transport": null,
- "cells": 75
+ "cells": 72
 }

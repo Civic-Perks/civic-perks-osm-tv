@@ -1,6 +1,6 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-22T04:05:23.716Z",
+ "at": "2026-12-25T10:55:34.657Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
@@ -8,7 +8,7 @@
   "cities": 0,
   "placesRead": 0,
   "places": 287,
-  "cells": 75,
+  "cells": 72,
   "withoutKind": 0,
   "droppedByCellCap": 0,
   "unchangedCells": 0,
@@ -19,7 +19,7 @@
   "TV"
  ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 5881,
+ "largestBytes": 5882,
  "largestFile": "-8.53,179.19,-8.52,179.20.json",
  "maxBytes": 1000000,
  "merged": false
